@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers</title>
+    <link rel="icon" type="image/png" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- header section -->
+<header class="header">
+    <div class="header-left">
+        <button class="burger-btn" id="burgerBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="#" class="logo">
+            <img src="images/logo.svg" alt="logo" class="logo-img">
+        </a>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-overlay" id="navOverlay"></div>
+        <div class="nav-menu">
+            <button class="nav-close" id="navClose">
+                <img src="images/icon-close.svg" alt="close">
+            </button>
+            <ul>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    </div>
+
+    <div class="header-right">
+
+        <div class="cart-wrapper">
+            <button class="cart-btn" id="cartBtn">
+                <img src="images/icon-cart.svg" alt="cart" class="cart-icon">
+                <span class="cart-count" id="cartCount" style="display:none">0</span>
+            </button>
+
+            <!-- cart popup -->
+            <div class="cart-dropdown" id="cartDropdown">
+                <div class="cart-header-title">Cart</div>
+                <div class="cart-body" id="cartBody">
+                    <p class="cart-empty">Your cart is empty.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="avatar-btn">
+            <img src="images/image-avatar.png" alt="user avatar" class="avatar-img">
+        </button>
+
+    </div>
+</header>
+
+<div class="divider"></div>
+
+<!-- main -->
+<main class="main-content">
+
+    <div class="product-images">
+        <div class="main-image-wrapper" id="mainImgWrapper">
+            <img src="images/image-product-1.jpg" alt="Product" class="main-product-img" id="mainImg">
+
+            <button class="arrow-btn arrow-prev" id="prevBtn">
+                <img src="images/icon-previous.svg" alt="prev">
+            </button>
+            <button class="arrow-btn arrow-next" id="nextBtn">
+                <img src="images/icon-next.svg" alt="next">
+            </button>
+        </div>
+
+        <!-- small images below -->
+        <div class="thumbnails">
+            <div class="thumb-item active" data-index="0">
+                <img src="images/image-product-1-thumbnail.jpg" alt="thumb 1">
+            </div>
+            <div class="thumb-item" data-index="1">
+                <img src="images/image-product-2-thumbnail.jpg" alt="thumb 2">
+            </div>
+            <div class="thumb-item" data-index="2">
+                <img src="images/image-product-3-thumbnail.jpg" alt="thumb 3">
+            </div>
+            <div class="thumb-item" data-index="3">
+                <img src="images/image-product-4-thumbnail.jpg" alt="thumb 4">
+            </div>
+        </div>
+    </div>
+
+    <!-- product text and buttons -->
+    <div class="product-info">
+        <p class="brand-name">SNEAKER COMPANY</p>
+        <h1 class="product-title">Fall Limited Edition<br>Sneakers</h1>
+        <p class="product-desc">These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they'll withstand everything
+          the weather can offer.</p>
+
+          <div class="price-section">
+            <div class="price-row">
+                <span class="current-price">$125.00</span>
+                <span class="discount-badge">50%</span>
+            </div>
+              <span class="original-price">$250.00</span>
+          </div>
+
+        <div class="add-to-cart">
+            <div class="quantity-control">
+                <button class="qty-btn" id="decreaseBtn">
+                    <img src="images/icon-minus.svg" alt="minus">
+                </button>
+                <span class="qty-value" id="qtyValue">0</span>
+                <button class="qty-btn" id="increaseBtn">
+                    <img src="images/icon-plus.svg" alt="plus">
+                </button>
+            </div>
+
+            <button class="add-cart-btn" id="addToCartBtn">
+                <img src="images/icon-cart.svg" alt="" class="btn-cart-icon">
+                Add to cart
+            </button>
+        </div>
+    </div>
+
+</main>
+
+<!-- lightbox - only shows on desktop when you click the big image -->
+<div class="lightbox-overlay" id="lightboxOverlay">
+    <div class="lightbox-content">
+
+        <button class="lightbox-close" id="lightboxClose">
+            <img src="images/icon-close.svg" alt="close" class="lightbox-close-icon">
+        </button>
+
+        <div class="lightbox-img-wrapper">
+            <img src="" alt="product" class="lightbox-main-img" id="lightboxImg">
+            <button class="arrow-btn arrow-prev lightbox-arrow" id="lightboxPrev">
+                <img src="images/icon-previous.svg" alt="prev">
+            </button>
+            <button class="arrow-btn arrow-next lightbox-arrow" id="lightboxNext">
+                <img src="images/icon-next.svg" alt="next">
+            </button>
+        </div>
+
+        <div class="lightbox-thumbs" id="lightboxThumbs">
+            <div class="thumb-item active" data-index="0">
+                <img src="images/image-product-1-thumbnail.jpg" alt="t1">
+            </div>
+            <div class="thumb-item" data-index="1">
+                <img src="images/image-product-2-thumbnail.jpg" alt="t2">
+            </div>
+            <div class="thumb-item" data-index="2">
+                <img src="images/image-product-3-thumbnail.jpg" alt="t3">
+            </div>
+            <div class="thumb-item" data-index="3">
+                <img src="images/image-product-4-thumbnail.jpg" alt="t4">
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
